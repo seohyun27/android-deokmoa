@@ -127,20 +127,19 @@ deokmoa/
 | 내 리뷰 모아보기 | 필터 기반 리뷰 조회      |
 | 설정        | 카테고리 관리          |
 
-> 📸 실제 화면
-#### 메인 화면
+### 📸 메인 화면
 ![메인 화면](./docs/images/main.png)
 
-#### 리뷰 작성 화면
+### 📸 리뷰 작성 화면
 ![리뷰 작성 화면](./docs/images/review.png)
 
-#### 랭킹 화면
+### 📸 랭킹 화면
 ![랭킹 화면](./docs/images/ranking.png)
 
-#### 필터 화면
+### 📸 필터 화면
 ![필터 화면](./docs/images/filter.png)
 
-#### 설정 화면
+### 📸 설정 화면
 ![설정 화면](./docs/images/setting.png)
 
 ---
