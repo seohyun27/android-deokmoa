@@ -24,8 +24,8 @@
 
 ## 📂 프로젝트 문서
 
-- [팀 프로젝트 제안서](./docs/팀프로젝트_제안서.pdf)
-- [구현 계획](./docs/구현_계획.md)
+- [프로젝트 제안서](./docs/proposal.pdf.pdf)
+- [발표 및 소개 자료](./docs/presentation-ppt.pdf)
 
 
 ## 📂 Repository 구조
