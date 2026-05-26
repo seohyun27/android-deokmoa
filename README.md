@@ -2,7 +2,7 @@
 > 메이저부터 마이너까지, 흩어져 있던 나의 모든 덕질을 하나로 기록하는 <br/>
 > **개인용 통합 덕질 기록 & 취향 분석 앱**
 
-[![Google Drive](https://img.shields.io/badge/Google%20Drive-Watch%20Demo%20Video-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1PNfpR2VuoHVUG6hD4DXAd1h5DufNmFRz/view?usp=drive_link)
+[![YouTube](https://img.shields.io/badge/YouTube-Watch%20Demo%20Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/8WBfA5waRQA)
 
 ## 🧩 프로젝트 소개
 
