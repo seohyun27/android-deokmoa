@@ -57,18 +57,6 @@
 
 <br/>
 
-## 화면
-
-| 메인 | 리뷰 작성 | 랭킹 |
-|:---:|:---:|:---:|
-| ![메인 화면](./docs/images/main.png) | ![리뷰 작성 화면](./docs/images/review.png) | ![랭킹 화면](./docs/images/ranking.png) |
-
-| 필터 | 설정 |
-|:---:|:---:|
-| ![필터 화면](./docs/images/filter.png) | ![설정 화면](./docs/images/setting.png) |
-
-<br/>
-
 ## Repository 구조
 
 ```text
@@ -78,3 +66,24 @@ deokmoa/
 ├─ docs/      # 기획 · 설계 · 발표 자료
 └─ README.md
 ```
+
+<br/>
+
+## 화면
+
+발표 자료에서 화면별 주요 기능을 표시한 캡처입니다.
+
+**메인**
+![메인 화면](./docs/images/main.png)
+
+**리뷰 작성**
+![리뷰 작성 화면](./docs/images/review.png)
+
+**랭킹 (취향 보기)**
+![랭킹 화면](./docs/images/ranking.png)
+
+**필터 (내 리뷰 모아보기)**
+![필터 화면](./docs/images/filter.png)
+
+**설정 (카테고리 관리)**
+![설정 화면](./docs/images/setting.png)
